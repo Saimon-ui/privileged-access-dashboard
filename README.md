@@ -129,12 +129,4 @@ The easiest way to deploy:
 - Software engineering / full-stack portfolio
 - Security operations center (SOC) tool demonstrations
 
----
-
-## 📄 License
-
-MIT — free to use, modify, and distribute.
-
----
-
 *Built with ❤️ and caffeine. Questions? Open an issue or reach out.*
