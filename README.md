@@ -47,7 +47,7 @@ A production-grade cybersecurity dashboard for monitoring and analyzing privileg
 
 ```bash
 # Clone the repo
-git clone https://github.com/YOUR_USERNAME/privileged-access-dashboard.git
+git clone https://github.com/Saimon-ui/privileged-access-dashboard.git
 cd privileged-access-dashboard
 
 # Install dependencies
